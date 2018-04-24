@@ -1,4 +1,7 @@
 **2018.4.24**
+
+[比赛地址](http://codeforces.com/group/XjaJjj44Sv/contest/101673)
+
 >1.H题 界限的判定x<0||y<0 (hjx) -1
 
 >2.D题 字符串转数字 (gy) -1
